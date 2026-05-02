@@ -1,0 +1,25 @@
+{
+  "video_id": "demo-001",
+  "video_title": "专家揭秘短视频辟谣关键策略",
+  "video_url": "https://example.com/demo.mp4",
+  "cover_url": "https://example.com/cover.jpg",
+  "asr_text": "这是一个关于谣言辟谣的短视频，专家解释了事实和证据。",
+  "ocr_text": "权威证据显示该消息不实。",
+  "caption_text": "官方声明: 请相信科学，不传播谣言。",
+  "description": "本视频为短视频内容治理提供参考，强调事实核查和用户心理影响。",
+  "comments": [
+    {"comment_id": "c1", "text": "很有帮助，支持官方辟谣。", "like_count": 12, "reply_count": 1},
+    {"comment_id": "c2", "text": "为什么会这样？我还是有点怀疑。", "like_count": 4, "reply_count": 0},
+    {"comment_id": "c3", "text": "不信，还是觉得这视频夸大了事实。", "like_count": 2, "reply_count": 0}
+  ],
+  "interaction_stats": {
+    "play_count": 1200,
+    "like_count": 240,
+    "collect_count": 32,
+    "share_count": 18,
+    "comment_count": 3
+  },
+  "metadata": {
+    "platform": "demo-platform"
+  }
+}

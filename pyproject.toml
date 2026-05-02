@@ -1,0 +1,12 @@
+[project]
+name = "backfireindex-agent"
+version = "0.1.0"
+description = "A prototype AI agent system for assessing short-video debunking acceptance risk."
+authors = ["BackfireIndex Agent Team <noreply@example.com>"]
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
